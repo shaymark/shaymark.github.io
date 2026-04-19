@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shay Mark — Web Projects</title>
+<meta name="description" content="A small collection of web projects by Shay Mark, including Flip for Your Treat — a coin flip tool based on variable-reward research for ADHD motivation." />
+<meta name="theme-color" content="#0f172a" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<!-- Google AdSense loader — replace ca-pub-XXXXXXXXXXXXXXXX with your publisher ID after approval -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+        crossorigin="anonymous"></script>
+<style>
+  :root {
+    --bg: #0f172a;
+    --bg-2: #1e293b;
+    --text: #f8fafc;
+    --muted: #cbd5e1;
+    --accent: #fbbf24;
+    --accent-2: #f59e0b;
+    --card: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background: radial-gradient(ellipse at top, #1e293b 0%, #0f172a 60%, #020617 100%);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    margin-bottom: 48px;
+    text-align: center;
+  }
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 1.1rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+    margin: 40px 0 16px;
+    color: var(--accent);
+  }
+  p { color: var(--muted); margin-bottom: 14px; }
+  p strong { color: var(--text); }
+
+  .project {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    transition: transform 0.15s ease, border-color 0.2s ease;
+  }
+  .project:hover { transform: translateY(-2px); border-color: rgba(251,191,36,0.4); }
+  .project h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .project .emoji { font-size: 1.6rem; }
+  .project p { margin-bottom: 16px; color: var(--muted); }
+  .btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+    color: #422006;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(251,191,36,0.3); }
+
+  .about {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-top: 16px;
+  }
+  .about p:last-child { margin-bottom: 0; }
+
+  footer {
+    text-align: center;
+    margin-top: 48px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    opacity: 0.7;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Shay Mark</h1>
+    <p class="tagline">Small web experiments, focused on useful tools and learning.</p>
+  </header>
+
+  <h2>Projects</h2>
+
+  <article class="project">
+    <h3><span class="emoji">🪙</span> Flip for Your Treat</h3>
+    <p>A coin-flip reward tool built around variable-reward research. Finishing tasks is hard when the brain gets used to the payoff — a surprise outcome keeps the motivation fresh. Works as an installable PWA on mobile, runs offline, with sound and haptics.</p>
+    <a class="btn" href="/coinFlip/">Open the app →</a>
+  </article>
+
+  <h2>About</h2>
+  <section class="about">
+    <p>This is a small personal space for web experiments. The first published project here is <strong>Flip for Your Treat</strong>, a lightweight tool inspired by how variable-ratio reinforcement schedules affect motivation — especially for people with ADHD who find guaranteed rewards quickly lose their motivational pull.</p>
+    <p>The site is built with plain HTML, CSS, and JavaScript and hosted on GitHub Pages. Source code for each project is linked from the project page itself.</p>
+    <p>More projects will be added over time. If you have feedback or ideas, feel free to open an issue on the relevant GitHub repository.</p>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Shay Mark · <a href="https://github.com/shaymark" rel="noopener">GitHub</a></p>
+  </footer>
+</div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
